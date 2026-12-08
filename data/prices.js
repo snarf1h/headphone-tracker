@@ -1,10 +1,10 @@
 window.PRICE_DATA = {
-    "generatedAt":  "2026-12-07T18:40:20Z",
+    "generatedAt":  "2026-12-08T00:40:20Z",
     "location":  "Edmonton, AB",
     "gstRate":  0.05,
     "fx":  {
-               "usdCad":  1.4213,
-               "source":  "Bank of Canada 2026-12-04"
+               "usdCad":  1.4239,
+               "source":  "Bank of Canada 2026-12-07"
            },
     "headphones":  [
                        {
@@ -15,6 +15,30 @@ window.PRICE_DATA = {
                            "why":  "Below this, the Bose Ultra and Sonos stop making sense; at $400 it wipes out the whole mid tier.",
                            "targetOther":  272,
                            "offers":  [
+                                          {
+                                              "sourceKey":  "amazon|amazon-ca|2",
+                                              "retailer":  "amazon-ca",
+                                              "retailerName":  "Amazon.ca",
+                                              "seller":  "",
+                                              "condition":  "new",
+                                              "title":  "Momentum 5 Wireless Headphones, ANC, 56 Hr Battery, Black",
+                                              "price":  569.95,
+                                              "currency":  "CAD",
+                                              "priceCad":  569.95,
+                                              "shipping":  0,
+                                              "shippingEstimated":  false,
+                                              "total":  569.95,
+                                              "url":  "https://www.amazon.ca/dp/B0H1YDZJQP",
+                                              "inStock":  true,
+                                              "inStore":  false,
+                                              "crossBorder":  false,
+                                              "requires":  "",
+                                              "notes":  [
+                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                        ],
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                              "stale":  false
+                                          },
                                           {
                                               "sourceKey":  "shopify|sennheiser|3",
                                               "retailer":  "sennheiser",
@@ -36,31 +60,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping. Student discounts via UNiDAYS / Student Beans come and go - check before buying."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "amazon|amazon-ca|2",
-                                              "retailer":  "amazon-ca",
-                                              "retailerName":  "Amazon.ca",
-                                              "seller":  "Amazon",
-                                              "condition":  "new",
-                                              "title":  "Momentum 5 Wireless Headphones, ANC, 57 Hr Battery, Bronze",
-                                              "price":  569.95,
-                                              "currency":  "CAD",
-                                              "priceCad":  569.95,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  569.95,
-                                              "url":  "https://www.amazon.ca/dp/B0H8B4MVQ1",
-                                              "inStock":  true,
-                                              "inStore":  false,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Free shipping with Prime on Amazon-fulfilled items."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -84,23 +84,23 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
                                               "sourceKey":  "amazon|amazon-ca|2",
                                               "retailer":  "amazon-ca",
                                               "retailerName":  "Amazon.ca",
-                                              "seller":  "",
+                                              "seller":  "Amazon",
                                               "condition":  "new",
-                                              "title":  "Momentum 5 Wireless Headphones, ANC, 56 Hr Battery, Black",
+                                              "title":  "Momentum 5 Wireless Headphones, ANC, 57 Hr Battery, Bronze",
                                               "price":  569.95,
                                               "currency":  "CAD",
                                               "priceCad":  569.95,
                                               "shipping":  0,
                                               "shippingEstimated":  false,
                                               "total":  569.95,
-                                              "url":  "https://www.amazon.ca/dp/B0H1YDZJQP",
+                                              "url":  "https://www.amazon.ca/dp/B0H8B4MVQ1",
                                               "inStock":  true,
                                               "inStore":  false,
                                               "crossBorder":  false,
@@ -108,7 +108,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -132,7 +132,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -156,7 +156,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -180,7 +180,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -204,7 +204,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -228,7 +228,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -252,7 +252,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           }
                                       ],
@@ -291,8 +291,8 @@ window.PRICE_DATA = {
                            "errors":  [
                                           {
                                               "retailer":  "Canada Computers",
-                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                              "at":  "2026-12-07T18:40:20Z"
+                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The operation has timed out\"",
+                                              "at":  "2026-12-08T00:40:20Z"
                                           }
                                       ]
                        },
@@ -326,7 +326,7 @@ window.PRICE_DATA = {
                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                             "Sold by third-party seller \u0027Phantom Intl\u0027 - check seller rating and warranty."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -350,7 +350,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -374,31 +374,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "amazon|amazon-ca|2",
-                                              "retailer":  "amazon-ca",
-                                              "retailerName":  "Amazon.ca",
-                                              "seller":  "",
-                                              "condition":  "new",
-                                              "title":  "WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Sand Pink",
-                                              "price":  478,
-                                              "currency":  "CAD",
-                                              "priceCad":  478,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  478,
-                                              "url":  "https://www.amazon.ca/dp/B0G6J3SV7P",
-                                              "inStock":  true,
-                                              "inStore":  false,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Free shipping with Prime on Amazon-fulfilled items."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -422,7 +398,31 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                              "stale":  false
+                                          },
+                                          {
+                                              "sourceKey":  "amazon|amazon-ca|2",
+                                              "retailer":  "amazon-ca",
+                                              "retailerName":  "Amazon.ca",
+                                              "seller":  "",
+                                              "condition":  "new",
+                                              "title":  "WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Sand Pink",
+                                              "price":  478,
+                                              "currency":  "CAD",
+                                              "priceCad":  478,
+                                              "shipping":  0,
+                                              "shippingEstimated":  false,
+                                              "total":  478,
+                                              "url":  "https://www.amazon.ca/dp/B0G6J3SV7P",
+                                              "inStock":  true,
+                                              "inStore":  false,
+                                              "crossBorder":  false,
+                                              "requires":  "",
+                                              "notes":  [
+                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                        ],
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -446,7 +446,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -470,7 +470,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -494,7 +494,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -518,7 +518,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -542,7 +542,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -566,55 +566,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "bestbuy|bestbuy|1",
-                                              "retailer":  "bestbuy",
-                                              "retailerName":  "Best Buy",
-                                              "seller":  "Best Buy",
-                                              "condition":  "new",
-                                              "title":  "Sony WH-1000XM6 Over-Ear Noise Cancelling Bluetooth Headphones - Sandstone",
-                                              "price":  479.99,
-                                              "currency":  "CAD",
-                                              "priceCad":  479.99,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  479.99,
-                                              "url":  "https://www.bestbuy.ca/en-ca/product/sony-wh-1000xm6-over-ear-noise-cancelling-bluetooth-headphones-sandstone/19869816",
-                                              "inStock":  true,
-                                              "inStore":  true,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "bestbuy|bestbuy|1",
-                                              "retailer":  "bestbuy",
-                                              "retailerName":  "Best Buy",
-                                              "seller":  "Best Buy",
-                                              "condition":  "new",
-                                              "title":  "Sony WH-1000XM6 Over-Ear Noise Cancelling Bluetooth Headphones - Silver",
-                                              "price":  479.99,
-                                              "currency":  "CAD",
-                                              "priceCad":  479.99,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  479.99,
-                                              "url":  "https://www.bestbuy.ca/en-ca/product/sony-wh-1000xm6-over-ear-noise-cancelling-bluetooth-headphones-silver/19320385",
-                                              "inStock":  true,
-                                              "inStore":  true,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -638,7 +590,31 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                              "stale":  false
+                                          },
+                                          {
+                                              "sourceKey":  "bestbuy|bestbuy|1",
+                                              "retailer":  "bestbuy",
+                                              "retailerName":  "Best Buy",
+                                              "seller":  "Best Buy",
+                                              "condition":  "new",
+                                              "title":  "Sony WH-1000XM6 Over-Ear Noise Cancelling Bluetooth Headphones - Silver",
+                                              "price":  479.99,
+                                              "currency":  "CAD",
+                                              "priceCad":  479.99,
+                                              "shipping":  0,
+                                              "shippingEstimated":  false,
+                                              "total":  479.99,
+                                              "url":  "https://www.bestbuy.ca/en-ca/product/sony-wh-1000xm6-over-ear-noise-cancelling-bluetooth-headphones-silver/19320385",
+                                              "inStock":  true,
+                                              "inStore":  true,
+                                              "crossBorder":  false,
+                                              "requires":  "",
+                                              "notes":  [
+                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
+                                                        ],
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -662,7 +638,31 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                              "stale":  false
+                                          },
+                                          {
+                                              "sourceKey":  "bestbuy|bestbuy|1",
+                                              "retailer":  "bestbuy",
+                                              "retailerName":  "Best Buy",
+                                              "seller":  "Best Buy",
+                                              "condition":  "new",
+                                              "title":  "Sony WH-1000XM6 Over-Ear Noise Cancelling Bluetooth Headphones - Sandstone",
+                                              "price":  479.99,
+                                              "currency":  "CAD",
+                                              "priceCad":  479.99,
+                                              "shipping":  0,
+                                              "shippingEstimated":  false,
+                                              "total":  479.99,
+                                              "url":  "https://www.bestbuy.ca/en-ca/product/sony-wh-1000xm6-over-ear-noise-cancelling-bluetooth-headphones-sandstone/19869816",
+                                              "inStock":  true,
+                                              "inStore":  true,
+                                              "crossBorder":  false,
+                                              "requires":  "",
+                                              "notes":  [
+                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
+                                                        ],
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -686,7 +686,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -710,7 +710,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -720,12 +720,12 @@ window.PRICE_DATA = {
                                               "seller":  "",
                                               "condition":  "new",
                                               "title":  "WH-1000XM6 Wireless Noise-Canceling Headphones with QN3 Processor (Black) Bundle with Bluetooth Audio Transmitter (2 Items)",
-                                              "price":  782.56,
+                                              "price":  784.35,
                                               "currency":  "CAD",
-                                              "priceCad":  782.56,
+                                              "priceCad":  784.35,
                                               "shipping":  0,
                                               "shippingEstimated":  false,
-                                              "total":  782.56,
+                                              "total":  784.35,
                                               "url":  "https://www.amazon.ca/dp/B0FCV1WYWK",
                                               "inStock":  true,
                                               "inStore":  false,
@@ -734,55 +734,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "amazon|amazon-ca|2",
-                                              "retailer":  "amazon-ca",
-                                              "retailerName":  "Amazon.ca",
-                                              "seller":  "",
-                                              "condition":  "new",
-                                              "title":  "WH-1000XM6 Flagship Wireless Noise Cancelling Headphones",
-                                              "price":  782.72,
-                                              "currency":  "CAD",
-                                              "priceCad":  782.72,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  782.72,
-                                              "url":  "https://www.amazon.ca/dp/B0F2TT8Q7M",
-                                              "inStock":  true,
-                                              "inStore":  false,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Free shipping with Prime on Amazon-fulfilled items."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
-                                              "stale":  false
-                                          },
-                                          {
-                                              "sourceKey":  "amazon|amazon-ca|2",
-                                              "retailer":  "amazon-ca",
-                                              "retailerName":  "Amazon.ca",
-                                              "seller":  "",
-                                              "condition":  "new",
-                                              "title":  "WH-1000XM6 Wireless Noise-Canceling Headphones (Black) Bundle",
-                                              "price":  797.08,
-                                              "currency":  "CAD",
-                                              "priceCad":  797.08,
-                                              "shipping":  0,
-                                              "shippingEstimated":  false,
-                                              "total":  797.08,
-                                              "url":  "https://www.amazon.ca/dp/B0FCVSV3M3",
-                                              "inStock":  true,
-                                              "inStore":  false,
-                                              "crossBorder":  false,
-                                              "requires":  "",
-                                              "notes":  [
-                                                            "Free shipping with Prime on Amazon-fulfilled items."
-                                                        ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           }
                                       ],
@@ -822,12 +774,12 @@ window.PRICE_DATA = {
                                           {
                                               "retailer":  "Sony Canada",
                                               "message":  "Edge timed out after 60s",
-                                              "at":  "2026-12-07T18:40:20Z"
+                                              "at":  "2026-12-08T00:40:20Z"
                                           },
                                           {
                                               "retailer":  "Canada Computers",
-                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                              "at":  "2026-12-07T18:40:20Z"
+                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (503) Server Unavailable.\"",
+                                              "at":  "2026-12-08T00:40:20Z"
                                           }
                                       ]
                        },
@@ -860,7 +812,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -884,7 +836,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -908,7 +860,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -932,7 +884,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -956,7 +908,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -980,7 +932,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1004,7 +956,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1028,7 +980,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1052,7 +1004,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1076,7 +1028,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1100,7 +1052,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1124,7 +1076,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1148,7 +1100,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1172,7 +1124,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1196,7 +1148,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1220,7 +1172,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1244,7 +1196,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1268,7 +1220,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1292,7 +1244,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1316,7 +1268,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           },
                                           {
@@ -1340,7 +1292,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping."
                                                         ],
-                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                               "stale":  false
                                           }
                                       ],
@@ -1417,7 +1369,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1442,7 +1394,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1466,7 +1418,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1542,7 +1494,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1618,7 +1570,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY; BUY MORE, SAVE MORE."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1693,7 +1645,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1718,7 +1670,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY; BUY MORE SAVE MORE."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1742,7 +1694,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1818,7 +1770,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1842,7 +1794,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1918,7 +1870,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1942,7 +1894,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2018,7 +1970,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2093,7 +2045,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2117,7 +2069,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2201,7 +2153,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027UGREEN GROUP LIMITED\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2271,7 +2223,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027UGREEN GROUP LIMITED\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2280,7 +2232,7 @@ window.PRICE_DATA = {
                                                               "retailerName":  "AliExpress",
                                                               "seller":  "Ugreen Official Store (4.9 stars, 600+ sold, 98.5% positive feedback)",
                                                               "condition":  "new",
-                                                              "title":  "UGREEN FineTrack Duo UGREEN FineTrack Mini Duo 2-in-1 Global Positioning Tracker, Smart Bluetooth Item Locator,Anti-Lost Tag for Bags, Keys",
+                                                              "title":  "UGREEN FineTrack Mini Duo 2-in-1 Global Positioning Tracker, Smart Bluetooth Item   Locator,Anti-Lost Tag for Bags, Keys",
                                                               "price":  28.29,
                                                               "currency":  "CAD",
                                                               "priceCad":  28.29,
@@ -2295,7 +2247,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false,
                                                               "stars":  4.9,
                                                               "sold":  600
@@ -2322,7 +2274,7 @@ window.PRICE_DATA = {
                                                                             "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty.",
                                                                             "Listing does not advertise free shipping - $12 estimated."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false,
                                                               "newCustomerOnly":  true,
                                                               "stars":  4.8,
@@ -2332,7 +2284,7 @@ window.PRICE_DATA = {
                                                               "sourceKey":  "aliexpress|aliexpress|2",
                                                               "retailer":  "aliexpress",
                                                               "retailerName":  "AliExpress",
-                                                              "seller":  "Ugreen Official Store (4.5 stars, 376 sold, 98.6% positive feedback)",
+                                                              "seller":  "Ugreen Official Store (4.5 stars, 377 sold, 98.6% positive feedback)",
                                                               "condition":  "new",
                                                               "title":  "UGREEN FineTrack Mini Duo 2‑in‑1 Global Positioning Tracker, Smart Bluetooth Item Locator,Anti‑Lost Tag for Bags, Keys",
                                                               "price":  27.38,
@@ -2350,10 +2302,10 @@ window.PRICE_DATA = {
                                                                             "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty.",
                                                                             "Listing does not advertise free shipping - $12 estimated."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false,
                                                               "stars":  4.5,
-                                                              "sold":  376
+                                                              "sold":  377
                                                           }
                                                       ],
                                            "manualLinks":  [
@@ -2421,7 +2373,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2491,7 +2443,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027Chipolo\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2515,7 +2467,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2539,7 +2491,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2563,7 +2515,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2587,7 +2539,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2664,7 +2616,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2688,7 +2640,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2712,7 +2664,31 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|canadacomputers|4",
+                                                              "retailer":  "canadacomputers",
+                                                              "retailerName":  "Canada Computers",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "DJI Mic Mini 2S Wireless Microphone (1 TX +1 Mobile RX +Charging Case)",
+                                                              "price":  148.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  148.99,
+                                                              "shipping":  9.99,
+                                                              "shippingEstimated":  true,
+                                                              "total":  158.98,
+                                                              "url":  "https://www.canadacomputers.com/en/lavalier-microphones/293328/dji-mic-mini-2s-wireless-microphone-1-tx-1-mobile-rx-charging-case-cprn0000055901.html",
+                                                              "inStock":  false,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "No Edmonton store; shipping estimated."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2725,9 +2701,9 @@ window.PRICE_DATA = {
                                                               "price":  149.99,
                                                               "currency":  "CAD",
                                                               "priceCad":  149.99,
-                                                              "shipping":  7.99,
+                                                              "shipping":  12.99,
                                                               "shippingEstimated":  false,
-                                                              "total":  157.98,
+                                                              "total":  162.98,
                                                               "url":  "https://www.bestbuy.ca/en-ca/product/dji-mic-mini-2s-wireless-microphone-1-tx-1-mobile-rx-charging-case/19968490",
                                                               "inStock":  true,
                                                               "inStore":  true,
@@ -2736,7 +2712,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2779,11 +2755,7 @@ window.PRICE_DATA = {
                                                                }
                                                            ],
                                            "errors":  [
-                                                          {
-                                                              "retailer":  "Canada Computers",
-                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2026-12-07T18:40:20Z"
-                                                          }
+
                                                       ]
                                        },
                                        {
@@ -2815,7 +2787,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2839,7 +2811,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2863,7 +2835,31 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|canadacomputers|4",
+                                                              "retailer":  "canadacomputers",
+                                                              "retailerName":  "Canada Computers",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "DJI Mic Mini 2S Wireless Microphone  (2 TX + 1 RX + Charging Case)",
+                                                              "price":  264.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  264.99,
+                                                              "shipping":  9.99,
+                                                              "shippingEstimated":  true,
+                                                              "total":  274.98,
+                                                              "url":  "https://www.canadacomputers.com/en/lavalier-microphones/293895/dji-mic-mini-2s-wireless-microphone-2-tx-1-rx-charging-case-cprn0000053801.html",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "No Edmonton store; shipping estimated."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2876,9 +2872,9 @@ window.PRICE_DATA = {
                                                               "price":  265.99,
                                                               "currency":  "CAD",
                                                               "priceCad":  265.99,
-                                                              "shipping":  7.99,
+                                                              "shipping":  12.99,
                                                               "shippingEstimated":  false,
-                                                              "total":  273.98,
+                                                              "total":  278.98,
                                                               "url":  "https://www.bestbuy.ca/en-ca/product/dji-mic-mini-2s-wireless-microphone-2-tx-1-rx-charging-case/19968488",
                                                               "inStock":  true,
                                                               "inStore":  true,
@@ -2887,7 +2883,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2930,11 +2926,7 @@ window.PRICE_DATA = {
                                                                }
                                                            ],
                                            "errors":  [
-                                                          {
-                                                              "retailer":  "Canada Computers",
-                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2026-12-07T18:40:20Z"
-                                                          }
+
                                                       ]
                                        },
                                        {
@@ -2966,7 +2958,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2991,7 +2983,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027JP Photo Video\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3016,11 +3008,7 @@ window.PRICE_DATA = {
                                                                }
                                                            ],
                                            "errors":  [
-                                                          {
-                                                              "retailer":  "Canada Computers",
-                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2026-12-07T18:40:20Z"
-                                                          }
+
                                                       ]
                                        },
                                        {
@@ -3052,7 +3040,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3076,7 +3064,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3100,7 +3088,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3113,9 +3101,9 @@ window.PRICE_DATA = {
                                                               "price":  119.99,
                                                               "currency":  "CAD",
                                                               "priceCad":  119.99,
-                                                              "shipping":  7.99,
+                                                              "shipping":  12.99,
                                                               "shippingEstimated":  false,
-                                                              "total":  127.98,
+                                                              "total":  132.98,
                                                               "url":  "https://www.bestbuy.ca/en-ca/product/dji-mic-mini-2-wireless-microphone-2-tx-mobile-receiver-charging-case/19854433",
                                                               "inStock":  true,
                                                               "inStore":  true,
@@ -3124,7 +3112,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3157,8 +3145,8 @@ window.PRICE_DATA = {
                                            "errors":  [
                                                           {
                                                               "retailer":  "Canada Computers",
-                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2026-12-07T18:40:20Z"
+                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The operation has timed out\"",
+                                                              "at":  "2026-12-08T00:40:20Z"
                                                           }
                                                       ]
                                        },
@@ -3191,7 +3179,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3215,7 +3203,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3239,7 +3227,31 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2026-12-07T18:40:20Z",
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|1",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "RØDE Wireless Micro - Compact Wireless Microphone, Two Mics with Charge Case for Smartphone Content Creation - USB-C, Blue",
+                                                              "price":  142.26,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  142.26,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  142.26,
+                                                              "url":  "https://www.amazon.ca/dp/B0FJX9TN15",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-08T00:40:20Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3266,8 +3278,8 @@ window.PRICE_DATA = {
                                            "errors":  [
                                                           {
                                                               "retailer":  "Canada Computers",
-                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2026-12-07T18:40:20Z"
+                                                              "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The operation has timed out\"",
+                                                              "at":  "2026-12-08T00:40:20Z"
                                                           }
                                                       ]
                                        }
@@ -3302,7 +3314,7 @@ window.PRICE_DATA = {
                       "title":  "Levoit smart air purifiers on Amazon.ca",
                       "note":  "Every Levoit air purifier on Amazon.ca that can be controlled from a phone (VeSync app), one row per listing, ranked by discount. Discount = how far today\u0027s price is below Amazon\u0027s own reference price (\"List\" or \"Was\"), which can be optimistic. Your buy price is 10% below each model\u0027s lowest Amazon.ca price on record (camelcamelcamel history and this tracker, set 6 Oct 2026); an email goes out when a listing reaches it. Non-smart models, replacement filters, humidifiers, bundles and two-purifier packs are left out.",
                       "brandName":  "Levoit",
-                      "updatedAt":  "2026-12-07T18:40:20Z",
+                      "updatedAt":  "2026-12-08T00:40:20Z",
                       "error":  null,
                       "items":  [
                                     {
@@ -3316,7 +3328,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0F3HYL51Z",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  175,
                                         "lowSeen":  204,
@@ -3333,7 +3345,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BGPF71Q6",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  180,
                                         "lowSeen":  199.99,
@@ -3350,7 +3362,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B09BJMY8HL",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  290,
                                         "lowSeen":  369.98,
@@ -3367,7 +3379,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0CGV8FLNX",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  180,
                                         "lowSeen":  283.99,
@@ -3384,7 +3396,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BHT3DQ8D",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  290,
                                         "lowSeen":  373.25,
@@ -3401,7 +3413,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0B252LDH7",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  516,
                                         "lowSeen":  528.93,
@@ -3418,7 +3430,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B09NBXDXJW",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  98,
                                         "lowSeen":  120.89,
@@ -3435,7 +3447,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B088GYSHDQ",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  98,
                                         "lowSeen":  113.94,
@@ -3452,7 +3464,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0GYY98MR7",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  138,
                                         "lowSeen":  140.79,
@@ -3470,27 +3482,10 @@ window.PRICE_DATA = {
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0GWLVKN9T",
                                         "lastSeen":  "2026-12-07T18:40:20Z",
-                                        "stale":  false,
+                                        "stale":  true,
                                         "target":  138,
                                         "lowSeen":  151.11,
                                         "lowSeenAt":  "2026-11-22T12:40:21Z"
-                                    },
-                                    {
-                                        "asin":  "B0H2V91TQZ",
-                                        "model":  "Vital Pet",
-                                        "title":  "Levoit smart Air Purifiers for Large Room Home Pets, Vital Pet White",
-                                        "price":  209.99,
-                                        "refPrice":  null,
-                                        "refLabel":  null,
-                                        "discountPct":  0,
-                                        "coupon":  null,
-                                        "deal":  null,
-                                        "url":  "https://www.amazon.ca/dp/B0H2V91TQZ",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
-                                        "stale":  false,
-                                        "target":  175,
-                                        "lowSeen":  169.99,
-                                        "lowSeenAt":  "2026-11-28T18:40:20Z"
                                     },
                                     {
                                         "asin":  "B0BNDM2RNG",
@@ -3503,11 +3498,28 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BNDM2RNG",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  143,
                                         "lowSeen":  169.98,
                                         "lowSeenAt":  "2026-10-20T12:40:20Z"
+                                    },
+                                    {
+                                        "asin":  "B0H2V91TQZ",
+                                        "model":  "Vital Pet",
+                                        "title":  "Levoit smart Air Purifiers for Large Room Home Pets, Vital Pet White",
+                                        "price":  209.99,
+                                        "refPrice":  null,
+                                        "refLabel":  null,
+                                        "discountPct":  0,
+                                        "coupon":  null,
+                                        "deal":  null,
+                                        "url":  "https://www.amazon.ca/dp/B0H2V91TQZ",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
+                                        "stale":  false,
+                                        "target":  175,
+                                        "lowSeen":  169.99,
+                                        "lowSeenAt":  "2026-11-28T18:40:20Z"
                                     },
                                     {
                                         "asin":  "B0CGVDBNJZ",
@@ -3520,7 +3532,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0CGVDBNJZ",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  143,
                                         "lowSeen":  215.11,
@@ -3529,15 +3541,15 @@ window.PRICE_DATA = {
                                     {
                                         "asin":  "B0GXKSC38S",
                                         "model":  "Vital Pet",
-                                        "title":  "Levoit Smart Pet Air Purifiers for Large Room Home, Vital Pet Pro",
+                                        "title":  "Smart Pet Air Purifiers for Large Room Home, Vital Pet Pro",
                                         "price":  281.27,
                                         "refPrice":  null,
                                         "refLabel":  null,
                                         "discountPct":  0,
-                                        "coupon":  null,
+                                        "coupon":  "20% off coupon",
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0GXKSC38S",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  175,
                                         "lowSeen":  226.67,
@@ -3555,7 +3567,7 @@ window.PRICE_DATA = {
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B08R794ZMX",
                                         "lastSeen":  "2026-12-07T18:40:20Z",
-                                        "stale":  false,
+                                        "stale":  true,
                                         "target":  207,
                                         "lowSeen":  254.99,
                                         "lowSeenAt":  "2026-10-06T16:42:50Z"
@@ -3581,14 +3593,14 @@ window.PRICE_DATA = {
                                         "asin":  "B09BJN3CX4",
                                         "model":  "Core 400S-P",
                                         "title":  "LEVOIT Smart Air Purifiers for Home Large Room Up to 1733 Ft² Core 400S-P",
-                                        "price":  444.02,
+                                        "price":  443.88,
                                         "refPrice":  null,
                                         "refLabel":  null,
                                         "discountPct":  0,
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B09BJN3CX4",
-                                        "lastSeen":  "2026-12-07T18:40:20Z",
+                                        "lastSeen":  "2026-12-08T00:40:20Z",
                                         "stale":  false,
                                         "target":  207,
                                         "lowSeen":  416.76,
