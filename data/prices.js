@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-    "generatedAt":  "2026-12-22T00:40:20Z",
+    "generatedAt":  "2026-12-22T06:21:48Z",
     "location":  "Edmonton, AB",
     "gstRate":  0.05,
     "fx":  {
@@ -3722,6 +3722,700 @@ window.PRICE_DATA = {
                                                                    "name":  "Walmart.ca",
                                                                    "inStore":  true,
                                                                    "url":  "https://www.walmart.ca/en/search?q=Olight%20Oclip%202%20Ultra",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       }
+                                   ]
+                     },
+                     {
+                         "id":  "coffee-machines",
+                         "title":  "Coffee machines",
+                         "icon":  "☕",
+                         "intro":  "One-button bean-to-cup machines that also froth the milk (added 22 Dec 2026). You set the buy lines; they are before GST and include shipping. Costco is checked three ways: its product pages, its online list of Philips and De\u0027Longhi machines (so one that comes back for Boxing Day is picked up), and in-store prices from the Costco West Fan Blog, which photographs shelf tags in BC, Alberta, Saskatchewan and Manitoba. An in-store price counts until its sale ends, or for 60 days if it is the regular price. Stock differs by warehouse, so check yours by item number first. Best Buy is priced for free store pickup (delivery adds about $13). Canadian Tire, Walmart and London Drugs block automated checks and are links on each item.",
+                         "items":  [
+                                       {
+                                           "id":  "philips-3200-lattego",
+                                           "name":  "Philips 3200 LatteGo",
+                                           "typical":  460,
+                                           "target":  420,
+                                           "why":  "Best value. One-button espresso, coffee, cappuccino and latte macchiato, with the easiest milk jug to clean (two parts, no tubes). No iced coffee, and a louder grinder than the 3300. Costco item 3833755, model EP3241/54. Seen 22 Dec 2026: $459.99 delivered at Costco.ca, out of stock at the North Edmonton store; $449.99 in Western Canada Costcos from 23 Oct to 7 Dec. Costco had it at $419.99 in Dec 2025.",
+                                           "targetOther":  336,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "cocowest|costco-west|1",
+                                                              "retailer":  "costco-west",
+                                                              "retailerName":  "Costco (in store)",
+                                                              "seller":  "Costco warehouse",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS ESPRESSO MACHINE 3200 SERIES LATTEGO (item 3833755)",
+                                                              "price":  449.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  449.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  449.99,
+                                                              "url":  "https://cocowest.ca/2026/12/costco-flyer-costco-sale-items-for-december-7-13-2026-2026-for-bc-ab-sk-mb/",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Shelf price at a Western Canada Costco, from the Costco West Fan Blog\u0027s photos. Members only. Price and stock differ by warehouse, so check yours by item number first.",
+                                                                            "Costco item 3833755, shelf tag photographed 2026-12-07."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:08Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|costco|2",
+                                                              "retailer":  "costco",
+                                                              "retailerName":  "Costco.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "Philips 3200 Series Fully Automatic Coffee \u0026 Espresso Machine with LatteGo",
+                                                              "price":  459.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  459.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  459.99,
+                                                              "url":  "https://www.costco.ca/p/-/philips-3200-series-fully-automatic-coffee--espresso-machine-with-lattego/4201001992",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:08Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "Canada Exclusive",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 3200 Series Fully Automatic Espresso Machine w/ LatteGo, Silver, EP3246/74",
+                                                              "price":  649.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  649.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  649.99,
+                                                              "url":  "https://www.amazon.ca/dp/B091MPHQ9M",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
+                                                                            "Sold by third-party seller \u0027Canada Exclusive\u0027 - check seller rating and warranty."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:08Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 3200 Series Fully Automatic Espresso Machine - LatteGo Milk Frother \u0026 Iced Coffee, 5 Coffee Varieties, Intuitive Touch Display, Black, (EP3241/74)",
+                                                              "price":  689.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  689.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  689.99,
+                                                              "url":  "https://www.amazon.ca/dp/B0B7P81K6S",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:08Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=Philips%203200%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=Philips%203200%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=Philips%203200%20LatteGo",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       },
+                                       {
+                                           "id":  "delonghi-magnifica-evo",
+                                           "name":  "De\u0027Longhi Magnifica Evo (LatteCrema)",
+                                           "typical":  600,
+                                           "target":  500,
+                                           "why":  "Seven one-button drinks including iced coffee, and a milk carafe that goes back in the fridge. Only the version with the automatic milk carafe counts (ECAM29084SB): the steam-wand version (ECAM29043SB) has the same name and often the same price. Seen 22 Dec 2026: $599.99 at Best Buy, De\u0027Longhi and Canadian Tire (list $999.99). Lowest on record at Amazon.ca: $599.98 (Nov 2026). Costco had the newer Evo Next in stores at $449.99 in July 2025.",
+                                           "targetOther":  400,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "Amazon",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Magnifica Evo Automatic Espresso Machine, Milk Frother, Silver",
+                                                              "price":  599.97,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  599.97,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  599.97,
+                                                              "url":  "https://www.amazon.ca/dp/B0B38KRTV6?th=1\u0026psc=1",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:52Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "bestbuy|bestbuy|1",
+                                                              "retailer":  "bestbuy",
+                                                              "retailerName":  "Best Buy",
+                                                              "seller":  "Best Buy",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Magnifica Evo Fully Automatic Espresso Machine Bean-to-Cup - Silver",
+                                                              "price":  599.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  599.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  599.99,
+                                                              "url":  "https://www.bestbuy.ca/en-ca/product/de-longhi-magnifica-evo-fully-automatic-espresso-machine-bean-to-cup-silver/16250764",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
+                                                                            "Price with free store pickup; delivery to Edmonton adds $12.99."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:52Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|delonghi|2",
+                                                              "retailer":  "delonghi",
+                                                              "retailerName":  "De\u0027Longhi Canada",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "Magnifica Evo Espresso Machine, Automatic Milk Frother",
+                                                              "price":  599.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  599.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  599.99,
+                                                              "url":  "https://www.delonghi.com/en-ca/p/magnifica-evo-magnifica-evo-espresso-machine-with-frother/ECAM29084SB.html?pid=0132250155",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "De\u0027Longhi\u0027s own Canadian store. Free shipping over $40."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:18:52Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=De\u0027Longhi%20Magnifica%20Evo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=De\u0027Longhi%20Magnifica%20Evo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=De\u0027Longhi%20Magnifica%20Evo",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       },
+                                       {
+                                           "id":  "philips-4400-lattego",
+                                           "name":  "Philips 4400 LatteGo",
+                                           "typical":  720,
+                                           "target":  520,
+                                           "why":  "The step up: 12 hot and iced drinks, a quieter grinder and the same easy-clean milk jug. The line is Costco\u0027s Boxing Day price from last year ($519.99, regular $719.99). Seen 22 Dec 2026: $1,199.99 at Best Buy, and not listed at Costco.ca, so Costco\u0027s Philips list is checked every run in case it comes back.",
+                                           "targetOther":  416,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|4",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "ALLOR STORE",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 4400 Series Fully Automatic Espresso Machine, LatteGo Milk System",
+                                                              "price":  1159.9,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1159.9,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1159.9,
+                                                              "url":  "https://www.amazon.ca/dp/B0CZGQ5KH7",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
+                                                                            "Sold by third-party seller \u0027ALLOR STORE\u0027 - check seller rating and warranty."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:19:32Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|4",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 4400 Series Fully Automatic Espresso Machine, LatteGo Milk System",
+                                                              "price":  1179.95,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1179.95,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1179.95,
+                                                              "url":  "https://www.amazon.ca/dp/B0FRM1VHXH",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:19:32Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "bestbuy|bestbuy|3",
+                                                              "retailer":  "bestbuy",
+                                                              "retailerName":  "Best Buy",
+                                                              "seller":  "Best Buy",
+                                                              "condition":  "new",
+                                                              "title":  "Philips 4400 Fully Automatic Espresso Machine Bean-to-Cup with Automatic Milk System - Silver",
+                                                              "price":  1199.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1199.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1199.99,
+                                                              "url":  "https://www.bestbuy.ca/en-ca/product/philips-4400-fully-automatic-espresso-machine-bean-to-cup-with-automatic-milk-system-silver/17916361",
+                                                              "inStock":  false,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:19:32Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|4",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 4400-12 Beverage Series Fully Automatic Espresso Maker, LatteGo, SilentBrew, Intuitive Screen, 2 User Profiles, 12 Settings for Ceramic Grinder, Black Silver - EP4446",
+                                                              "price":  1279.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1279.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1279.99,
+                                                              "url":  "https://www.amazon.ca/dp/B0DXFTMRP2",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:19:32Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=Philips%204400%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=Philips%204400%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=Philips%204400%20LatteGo",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       },
+                                       {
+                                           "id":  "philips-3300-lattego",
+                                           "name":  "Philips 3300 LatteGo",
+                                           "typical":  600,
+                                           "target":  500,
+                                           "why":  "The 3200 plus iced coffee and a quieter grinder (SilentBrew). Best Buy\u0027s is the EP3347/90. Seen 22 Dec 2026: $599.99 at Best Buy (list $999.99, on sale to 31 Dec). Lowest found: $579.99 at Best Buy in Dec 2025.",
+                                           "targetOther":  400,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|2",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "Amazon",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 3300 Series Fully Automatic Espresso Machine, LatteGo Milk System",
+                                                              "price":  599.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  599.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  599.99,
+                                                              "url":  "https://www.amazon.ca/dp/B0CZ4GN5YT",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:20:13Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "bestbuy|bestbuy|1",
+                                                              "retailer":  "bestbuy",
+                                                              "retailerName":  "Best Buy",
+                                                              "seller":  "Best Buy",
+                                                              "condition":  "new",
+                                                              "title":  "Philips 3300 Fully Automatic Espresso Machine Bean-to-Cup with Automatic Milk System - Silver",
+                                                              "price":  599.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  599.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  599.99,
+                                                              "url":  "https://www.bestbuy.ca/en-ca/product/philips-3300-fully-automatic-espresso-machine-bean-to-cup-with-automatic-milk-system-silver/17916362",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
+                                                                            "Price with free store pickup; delivery to Edmonton adds $12.99."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:20:13Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=Philips%203300%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=Philips%203300%20LatteGo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=Philips%203300%20LatteGo",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       },
+                                       {
+                                           "id":  "delonghi-magnifica-duo",
+                                           "name":  "De\u0027Longhi Magnifica Duo",
+                                           "typical":  1000,
+                                           "target":  800,
+                                           "why":  "Hot and cold milk foam from two carafes, cold brew, and saved user profiles. Model ECAM33080SXB. Seen 22 Dec 2026: $999.99 at Best Buy and Canadian Tire (list $1,299.99, on sale to 31 Dec).",
+                                           "targetOther":  640,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "Amazon",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Magnifica Duo Automatic Espresso Machine, Milk Frother, Silver",
+                                                              "price":  999.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  999.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  999.99,
+                                                              "url":  "https://www.amazon.ca/dp/B0H31SYSWZ",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:09Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|delonghi|2",
+                                                              "retailer":  "delonghi",
+                                                              "retailerName":  "De\u0027Longhi Canada",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "Magnifica Duo Fully Automatic Espresso Machine",
+                                                              "price":  999.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  999.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  999.99,
+                                                              "url":  "https://www.delonghi.com/en-ca/p/magnifica-duo-magnifica-duo-fully-automatic-espresso-machine/ECAM33080SXB.html?pid=0132250263",
+                                                              "inStock":  false,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "De\u0027Longhi\u0027s own Canadian store. Free shipping over $40."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:09Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "bestbuy|bestbuy|1",
+                                                              "retailer":  "bestbuy",
+                                                              "retailerName":  "Best Buy",
+                                                              "seller":  "Best Buy",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Magnifica Duo Fully Automatic Espresso Machine Bean-to-Cup - Silver",
+                                                              "price":  999.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  999.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  999.99,
+                                                              "url":  "https://www.bestbuy.ca/en-ca/product/de-longhi-magnifica-duo-fully-automatic-espresso-machine-bean-to-cup-silver/19962310",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
+                                                                            "Price with free store pickup; delivery to Edmonton adds $12.99."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:09Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=De\u0027Longhi%20Magnifica%20Duo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=De\u0027Longhi%20Magnifica%20Duo",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=De\u0027Longhi%20Magnifica%20Duo",
+                                                                   "note":  null
+                                                               }
+                                                           ],
+                                           "errors":  [
+
+                                                      ]
+                                       },
+                                       {
+                                           "id":  "delonghi-dinamica-plus",
+                                           "name":  "De\u0027Longhi Dinamica Plus",
+                                           "typical":  1000,
+                                           "target":  800,
+                                           "why":  "24 recipes and a touchscreen; hot milk foam only. Costco item 2508808, model ECAM38085SB; the older app-connected ECAM37095TI counts too. Seen 22 Dec 2026: $999.99 delivered at Costco.ca, out of stock at the North Edmonton store. De\u0027Longhi lists it at $1,499.99 and had it at $1,199.99 for Mother\u0027s Day 2026.",
+                                           "targetOther":  640,
+                                           "offers":  [
+                                                          {
+                                                              "sourceKey":  "page|costco|2",
+                                                              "retailer":  "costco",
+                                                              "retailerName":  "Costco.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Dinamica Plus Fully Automatic Espresso Machine",
+                                                              "price":  999.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  999.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  999.99,
+                                                              "url":  "https://www.costco.ca/p/-/delonghi-dinamica-plus-fully-automatic-espresso-machine/4201020512",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:48Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "cocowest|costco-west|1",
+                                                              "retailer":  "costco-west",
+                                                              "retailerName":  "Costco (in store)",
+                                                              "seller":  "Costco warehouse",
+                                                              "condition":  "new",
+                                                              "title":  "DELONGHI DINAMICA PLUS ESPRESSO MACHINE (item 2508808)",
+                                                              "price":  999.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  999.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  999.99,
+                                                              "url":  "https://cocowest.ca/2026/11/costco-flyer-costco-sale-items-for-november-2-8-2026-2026-for-bc-ab-sk-mb/",
+                                                              "inStock":  true,
+                                                              "inStore":  true,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Shelf price at a Western Canada Costco, from the Costco West Fan Blog\u0027s photos. Members only. Price and stock differ by warehouse, so check yours by item number first.",
+                                                                            "Costco item 2508808, shelf tag photographed 2026-11-02."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:48Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "page|delonghi|3",
+                                                              "retailer":  "delonghi",
+                                                              "retailerName":  "De\u0027Longhi Canada",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "Dinamica Plus Espresso Machine",
+                                                              "price":  1499.99,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1499.99,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1499.99,
+                                                              "url":  "https://www.delonghi.com/en-ca/p/dinamica-plus-dinamica-plus-espresso-machine/ECAM38085SB.html?pid=0132250027",
+                                                              "inStock":  false,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "De\u0027Longhi\u0027s own Canadian store. Free shipping over $40."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:48Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|4",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "DiscoveryDepot",
+                                                              "condition":  "new",
+                                                              "title":  "De\u0027Longhi Dinamica Plus Connected Espresso \u0026 Coffee Machine with Automatic Milk Frother, 18 Recipes, Built in Grinder, App Compatible, LatteCrema Technology for Ideal Milk Texture, Color Touch Display",
+                                                              "price":  1949.97,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1949.97,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1949.97,
+                                                              "url":  "https://www.amazon.ca/dp/B08TGCTT6C",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
+                                                                            "Sold by third-party seller \u0027DiscoveryDepot\u0027 - check seller rating and warranty."
+                                                                        ],
+                                                              "lastSeen":  "2026-12-22T06:21:48Z",
+                                                              "stale":  false
+                                                          }
+                                                      ],
+                                           "manualLinks":  [
+                                                               {
+                                                                   "name":  "Canadian Tire",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.canadiantire.ca/en/search-results.html?q=De\u0027Longhi%20Dinamica%20Plus",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "Walmart.ca",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.walmart.ca/en/search?q=De\u0027Longhi%20Dinamica%20Plus",
+                                                                   "note":  null
+                                                               },
+                                                               {
+                                                                   "name":  "London Drugs",
+                                                                   "inStore":  true,
+                                                                   "url":  "https://www.londondrugs.com/search?q=De\u0027Longhi%20Dinamica%20Plus",
                                                                    "note":  null
                                                                }
                                                            ],
