@@ -1,5 +1,5 @@
 window.PRICE_DATA = {
-    "generatedAt":  "2027-01-02T00:40:19Z",
+    "generatedAt":  "2027-01-02T06:40:19Z",
     "location":  "Edmonton, AB",
     "gstRate":  0.05,
     "fx":  {
@@ -36,7 +36,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -60,7 +60,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -84,7 +84,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -108,7 +108,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -132,7 +132,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -156,7 +156,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -180,7 +180,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -204,7 +204,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -228,7 +228,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping. Student discounts via UNiDAYS / Student Beans come and go - check before buying."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           }
                                       ],
@@ -268,7 +268,7 @@ window.PRICE_DATA = {
                                           {
                                               "retailer":  "Canada Computers",
                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                              "at":  "2027-01-02T00:40:19Z"
+                                              "at":  "2027-01-02T06:40:19Z"
                                           }
                                       ]
                        },
@@ -302,7 +302,7 @@ window.PRICE_DATA = {
                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                             "Sold by third-party seller \u0027Phantom Intl\u0027 - check seller rating and warranty."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -326,7 +326,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -350,7 +350,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -374,7 +374,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -398,7 +398,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -422,7 +422,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -446,7 +446,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -470,7 +470,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -494,7 +494,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -518,7 +518,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -542,7 +542,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -566,7 +566,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -590,7 +590,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -614,7 +614,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -638,7 +638,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -662,7 +662,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -686,7 +686,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -710,7 +710,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           }
                                       ],
@@ -750,12 +750,12 @@ window.PRICE_DATA = {
                                           {
                                               "retailer":  "Sony Canada",
                                               "message":  "Edge timed out after 60s",
-                                              "at":  "2027-01-02T00:40:19Z"
+                                              "at":  "2027-01-02T06:40:19Z"
                                           },
                                           {
                                               "retailer":  "Canada Computers",
                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                              "at":  "2027-01-02T00:40:19Z"
+                                              "at":  "2027-01-02T06:40:19Z"
                                           }
                                       ]
                        },
@@ -788,7 +788,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -812,7 +812,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -836,7 +836,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -845,14 +845,14 @@ window.PRICE_DATA = {
                                               "retailerName":  "Amazon.ca",
                                               "seller":  "Amazon",
                                               "condition":  "new",
-                                              "title":  "QuietComfort Ultra Bluetooth Headphones (2nd Gen), Wireless Headphones with Spatial Audio, Over Ear Noise Cancelling with Mic, Up to 30 Hours of Play time, White",
+                                              "title":  "QuietComfort Ultra Bluetooth Headphones (2nd Gen), Wireless Headphones with Spatial Audio, Over Ear Noise Cancelling with Mic, Up to 30 Hours of Play time, Cherry Chocolate - Limited Edition",
                                               "price":  479,
                                               "currency":  "CAD",
                                               "priceCad":  479,
                                               "shipping":  0,
                                               "shippingEstimated":  false,
                                               "total":  479,
-                                              "url":  "https://www.amazon.ca/dp/B0FDKRX5G9",
+                                              "url":  "https://www.amazon.ca/dp/B0H8D1VDKY",
                                               "inStock":  true,
                                               "inStore":  false,
                                               "crossBorder":  false,
@@ -860,7 +860,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -884,7 +884,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -908,7 +908,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -932,7 +932,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -956,7 +956,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -980,7 +980,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1004,7 +1004,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1028,7 +1028,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1052,7 +1052,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1076,7 +1076,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1100,7 +1100,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping over $50; store pickup in Edmonton."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1124,7 +1124,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1148,7 +1148,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1172,7 +1172,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1196,7 +1196,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1220,7 +1220,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Shipping is usually free on headphones sold by Newegg; confirm at checkout."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1244,7 +1244,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1268,7 +1268,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1292,7 +1292,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           },
                                           {
@@ -1316,7 +1316,7 @@ window.PRICE_DATA = {
                                               "notes":  [
                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                         ],
-                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                               "stale":  false
                                           }
                                       ],
@@ -1394,7 +1394,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1418,7 +1418,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1494,7 +1494,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1570,7 +1570,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY; BUY MORE, SAVE MORE."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1646,7 +1646,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY; BUY MORE SAVE MORE."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1670,7 +1670,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1694,7 +1694,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1770,7 +1770,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1794,7 +1794,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1870,7 +1870,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -1894,7 +1894,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -1970,7 +1970,7 @@ window.PRICE_DATA = {
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store.",
                                                                             "Home Depot promotion: FREE DELIVERY."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2045,7 +2045,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Price at the Edmonton South store (#7065). The appliances here showed free delivery in Oct 2026; otherwise pick up in store."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2069,7 +2069,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2153,7 +2153,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027UGREEN GROUP LIMITED\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2223,35 +2223,8 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027UGREEN GROUP LIMITED\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
-                                                          },
-                                                          {
-                                                              "sourceKey":  "aliexpress|aliexpress|2",
-                                                              "retailer":  "aliexpress",
-                                                              "retailerName":  "AliExpress",
-                                                              "seller":  "UGREEN Direct Store (4.8 stars, 3K+ sold, 98.6% positive feedback)",
-                                                              "condition":  "new",
-                                                              "title":  "UGREEN FineTrack Mini Duo 2-in-1 Global Positioning Tracker, Smart Bluetooth Item   Locator,Anti-Lost Tag for Bags. Keys",
-                                                              "price":  27.75,
-                                                              "currency":  "CAD",
-                                                              "priceCad":  27.75,
-                                                              "shipping":  0,
-                                                              "shippingEstimated":  false,
-                                                              "total":  27.75,
-                                                              "url":  "https://www.aliexpress.com/item/1005012823957853.html",
-                                                              "inStock":  true,
-                                                              "inStore":  false,
-                                                              "crossBorder":  true,
-                                                              "requires":  "New AliExpress accounts only (one-time welcome deal) - existing customers pay the regular price",
-                                                              "notes":  [
-                                                                            "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty."
-                                                                        ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
-                                                              "stale":  false,
-                                                              "newCustomerOnly":  true,
-                                                              "stars":  4.8,
-                                                              "sold":  3000
                                                           },
                                                           {
                                                               "sourceKey":  "aliexpress|aliexpress|2",
@@ -2274,7 +2247,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false,
                                                               "stars":  4.9,
                                                               "sold":  749
@@ -2301,10 +2274,37 @@ window.PRICE_DATA = {
                                                                             "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty.",
                                                                             "Listing does not advertise free shipping - $12 estimated."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false,
                                                               "stars":  4.5,
                                                               "sold":  371
+                                                          },
+                                                          {
+                                                              "sourceKey":  "aliexpress|aliexpress|2",
+                                                              "retailer":  "aliexpress",
+                                                              "retailerName":  "AliExpress",
+                                                              "seller":  "UGREEN Direct Store (4.8 stars, 3K+ sold, 98.6% positive feedback)",
+                                                              "condition":  "new",
+                                                              "title":  "UGREEN FineTrack Mini Duo 2-in-1 Global Positioning Tracker, Smart Bluetooth Item   Locator,Anti-Lost Tag for Bags. Keys",
+                                                              "price":  27.75,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  27.75,
+                                                              "shipping":  12,
+                                                              "shippingEstimated":  true,
+                                                              "total":  39.75,
+                                                              "url":  "https://www.aliexpress.com/item/1005012823957853.html",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  true,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Marketplace listing - lowest variant price shown; confirm the exact model and shipping before buying. Long delivery, limited warranty.",
+                                                                            "Listing does not advertise free shipping - $12 estimated."
+                                                                        ],
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
+                                                              "stale":  false,
+                                                              "stars":  4.8,
+                                                              "sold":  3000
                                                           }
                                                       ],
                                            "manualLinks":  [
@@ -2372,7 +2372,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2441,7 +2441,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2465,39 +2465,14 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
                                                               "sourceKey":  "amazon|amazon-ca|2",
                                                               "retailer":  "amazon-ca",
                                                               "retailerName":  "Amazon.ca",
-                                                              "seller":  "",
-                                                              "condition":  "new",
-                                                              "title":  "Chipolo POP Tracking Tag – Bluetooth key finder, luggage tracker",
-                                                              "price":  39,
-                                                              "currency":  "CAD",
-                                                              "priceCad":  39,
-                                                              "shipping":  0,
-                                                              "shippingEstimated":  false,
-                                                              "total":  39,
-                                                              "url":  "https://www.amazon.ca/dp/B0DZXTLD38",
-                                                              "inStock":  false,
-                                                              "inStore":  false,
-                                                              "crossBorder":  false,
-                                                              "requires":  "",
-                                                              "notes":  [
-                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
-                                                                            "Search results showed $39 but the product page has no offer to add to cart - treated as unavailable."
-                                                                        ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
-                                                              "stale":  false
-                                                          },
-                                                          {
-                                                              "sourceKey":  "amazon|amazon-ca|2",
-                                                              "retailer":  "amazon-ca",
-                                                              "retailerName":  "Amazon.ca",
-                                                              "seller":  "",
+                                                              "seller":  "Chipolo",
                                                               "condition":  "new",
                                                               "title":  "Chipolo POP Tracking Tag – Bluetooth Key Finder, Luggage Tracker",
                                                               "price":  39,
@@ -2512,9 +2487,10 @@ window.PRICE_DATA = {
                                                               "crossBorder":  false,
                                                               "requires":  "",
                                                               "notes":  [
-                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
+                                                                            "Sold by third-party seller \u0027Chipolo\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2538,7 +2514,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2615,7 +2591,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2639,7 +2615,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2663,7 +2639,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2687,7 +2663,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2733,7 +2709,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "Canada Computers",
                                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        },
@@ -2766,7 +2742,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2790,7 +2766,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2814,7 +2790,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2838,7 +2814,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2884,7 +2860,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "Canada Computers",
                                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        },
@@ -2917,7 +2893,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -2942,7 +2918,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027JP Photo Video\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -2970,7 +2946,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "Canada Computers",
                                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        },
@@ -3003,7 +2979,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping over $50; store pickup in Edmonton."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3027,7 +3003,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3051,7 +3027,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3075,7 +3051,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3109,7 +3085,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "Canada Computers",
                                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        },
@@ -3143,7 +3119,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027quick pix\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3167,7 +3143,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3191,7 +3167,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Calgary camera shop. Free Canada Post shipping over $99 (otherwise $15-30)."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3219,7 +3195,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "Canada Computers",
                                                               "message":  "Exception calling \"GetResponse\" with \"0\" argument(s): \"The remote server returned an error: (403) Forbidden.\"",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        }
@@ -3260,7 +3236,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3285,7 +3261,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027OLIGHT USA\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3309,7 +3285,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3333,7 +3309,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Olight\u0027s own Canadian store. Free shipping over $89, otherwise $11.99; ships in 2-3 business days, then 3-12 days to arrive. The price shown is the cheapest colour on the page, at the public price: sign-in-only member prices (holiday sales) aren\u0027t seen."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3357,7 +3333,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3381,7 +3357,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Canadian knife and flashlight chain. It has a West Edmonton Mall store, but these Olight lights are online-only (no store pickup or returns). Free shipping over $149, otherwise $14.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3415,6 +3391,30 @@ window.PRICE_DATA = {
                                                               "sourceKey":  "amazon|amazon-ca|3",
                                                               "retailer":  "amazon-ca",
                                                               "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "OLIGHT Oclip 2 Ultra Flashlight Rechargeable EDC, R/UV Light, Olive Green",
+                                                              "price":  93.95,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  93.95,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  93.95,
+                                                              "url":  "https://www.amazon.ca/dp/B0HBBWHYVN",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
                                                               "seller":  "OLIGHT USA",
                                                               "condition":  "new",
                                                               "title":  "OLIGHT Oclip 2 Ultra Flashlight Rechargeable EDC, R/UV Light, Onyx Black",
@@ -3433,31 +3433,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027OLIGHT USA\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
-                                                              "stale":  false
-                                                          },
-                                                          {
-                                                              "sourceKey":  "amazon|amazon-ca|3",
-                                                              "retailer":  "amazon-ca",
-                                                              "retailerName":  "Amazon.ca",
-                                                              "seller":  "",
-                                                              "condition":  "new",
-                                                              "title":  "OLIGHT Oclip 2 Ultra Flashlight Rechargeable EDC, R/UV Light, Olive Green",
-                                                              "price":  93.95,
-                                                              "currency":  "CAD",
-                                                              "priceCad":  93.95,
-                                                              "shipping":  0,
-                                                              "shippingEstimated":  false,
-                                                              "total":  93.95,
-                                                              "url":  "https://www.amazon.ca/dp/B0HBBWHYVN",
-                                                              "inStock":  true,
-                                                              "inStore":  false,
-                                                              "crossBorder":  false,
-                                                              "requires":  "",
-                                                              "notes":  [
-                                                                            "Free shipping with Prime on Amazon-fulfilled items."
-                                                                        ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3481,7 +3457,31 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Olight\u0027s own Canadian store. Free shipping over $89, otherwise $11.99; ships in 2-3 business days, then 3-12 days to arrive. The price shown is the cheapest colour on the page, at the public price: sign-in-only member prices (holiday sales) aren\u0027t seen."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|3",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "OLIGHT Oclip 2 Ultra EDC Rechargeable Flashlight Clip Light, Amber Orange",
+                                                              "price":  106.95,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  106.95,
+                                                              "shipping":  0,
+                                                              "shippingEstimated":  false,
+                                                              "total":  106.95,
+                                                              "url":  "https://www.amazon.ca/dp/B0H9G2D5KB",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items."
+                                                                        ],
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3505,7 +3505,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Canadian knife and flashlight chain. It has a West Edmonton Mall store, but these Olight lights are online-only (no store pickup or returns). Free shipping over $149, otherwise $14.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3529,7 +3529,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3553,7 +3553,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Canadian knife and flashlight chain. It has a West Edmonton Mall store, but these Olight lights are online-only (no store pickup or returns). Free shipping over $149, otherwise $14.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3577,7 +3577,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Canadian knife and flashlight chain. It has a West Edmonton Mall store, but these Olight lights are online-only (no store pickup or returns). Free shipping over $149, otherwise $14.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3601,7 +3601,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3661,7 +3661,7 @@ window.PRICE_DATA = {
                                                                             "Shelf price at a Western Canada Costco, from the Costco West Fan Blog\u0027s photos. Members only. Price and stock differ by warehouse, so check yours by item number first.",
                                                                             "Costco item 3833755, shelf tag photographed 2026-12-07."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3685,7 +3685,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3710,7 +3710,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027Canada Exclusive\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3734,7 +3734,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3791,7 +3791,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3815,7 +3815,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "De\u0027Longhi\u0027s own Canadian store. Free shipping over $40."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3840,7 +3840,7 @@ window.PRICE_DATA = {
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
                                                                             "Price with free store pickup; delivery to Edmonton adds $17.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -3880,32 +3880,7 @@ window.PRICE_DATA = {
                                                               "sourceKey":  "amazon|amazon-ca|4",
                                                               "retailer":  "amazon-ca",
                                                               "retailerName":  "Amazon.ca",
-                                                              "seller":  "ALLOR STORE",
-                                                              "condition":  "new",
-                                                              "title":  "PHILIPS 4400 Series Fully Automatic Espresso Machine, LatteGo Milk System",
-                                                              "price":  1159.9,
-                                                              "currency":  "CAD",
-                                                              "priceCad":  1159.9,
-                                                              "shipping":  0,
-                                                              "shippingEstimated":  false,
-                                                              "total":  1159.9,
-                                                              "url":  "https://www.amazon.ca/dp/B0CZGQ5KH7",
-                                                              "inStock":  true,
-                                                              "inStore":  false,
-                                                              "crossBorder":  false,
-                                                              "requires":  "",
-                                                              "notes":  [
-                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
-                                                                            "Sold by third-party seller \u0027ALLOR STORE\u0027 - check seller rating and warranty."
-                                                                        ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
-                                                              "stale":  false
-                                                          },
-                                                          {
-                                                              "sourceKey":  "amazon|amazon-ca|4",
-                                                              "retailer":  "amazon-ca",
-                                                              "retailerName":  "Amazon.ca",
-                                                              "seller":  "",
+                                                              "seller":  "Canada Exclusive",
                                                               "condition":  "new",
                                                               "title":  "PHILIPS 4400 Series Fully Automatic Espresso Machine, LatteGo Milk System",
                                                               "price":  1179.95,
@@ -3920,9 +3895,34 @@ window.PRICE_DATA = {
                                                               "crossBorder":  false,
                                                               "requires":  "",
                                                               "notes":  [
+                                                                            "Free shipping with Prime on Amazon-fulfilled items.",
+                                                                            "Sold by third-party seller \u0027Canada Exclusive\u0027 - check seller rating and warranty."
+                                                                        ],
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
+                                                              "stale":  false
+                                                          },
+                                                          {
+                                                              "sourceKey":  "amazon|amazon-ca|4",
+                                                              "retailer":  "amazon-ca",
+                                                              "retailerName":  "Amazon.ca",
+                                                              "seller":  "",
+                                                              "condition":  "new",
+                                                              "title":  "PHILIPS 4400 Series Fully Automatic Espresso Machine, LatteGo Milk System",
+                                                              "price":  1159.9,
+                                                              "currency":  "CAD",
+                                                              "priceCad":  1159.9,
+                                                              "shipping":  24.9,
+                                                              "shippingEstimated":  false,
+                                                              "total":  1184.8,
+                                                              "url":  "https://www.amazon.ca/dp/B0CZGQ5KH7",
+                                                              "inStock":  true,
+                                                              "inStore":  false,
+                                                              "crossBorder":  false,
+                                                              "requires":  "",
+                                                              "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3946,7 +3946,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -3970,7 +3970,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -4028,7 +4028,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027Speedi Deals Liquidation\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -4052,7 +4052,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Free shipping with Prime on Amazon-fulfilled items."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -4077,7 +4077,7 @@ window.PRICE_DATA = {
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
                                                                             "Price with free store pickup; delivery to Edmonton adds $11.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -4135,7 +4135,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027Lavish eSales inc.\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -4160,7 +4160,7 @@ window.PRICE_DATA = {
                                                                             "Sold by Best Buy itself - returnable at an Edmonton store; free store pickup. Marketplace (third-party) listings are excluded.",
                                                                             "Price with free store pickup; delivery to Edmonton adds $11.99."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -4184,7 +4184,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "De\u0027Longhi\u0027s own Canadian store. Free shipping over $40."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -4241,32 +4241,7 @@ window.PRICE_DATA = {
                                                               "notes":  [
                                                                             "Members only. Online price includes shipping; the Edmonton warehouse price is often lower - worth checking in person."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
-                                                              "stale":  false
-                                                          },
-                                                          {
-                                                              "sourceKey":  "cocowest|costco-west|1",
-                                                              "retailer":  "costco-west",
-                                                              "retailerName":  "Costco (in store)",
-                                                              "seller":  "Costco warehouse",
-                                                              "condition":  "new",
-                                                              "title":  "DELONGHI DINAMICA PLUS ESPRESSO MACHINE (item 2508808)",
-                                                              "price":  999.99,
-                                                              "currency":  "CAD",
-                                                              "priceCad":  999.99,
-                                                              "shipping":  0,
-                                                              "shippingEstimated":  false,
-                                                              "total":  999.99,
-                                                              "url":  "https://cocowest.ca/2026/11/costco-flyer-costco-sale-items-for-november-2-8-2026-2026-for-bc-ab-sk-mb/",
-                                                              "inStock":  true,
-                                                              "inStore":  true,
-                                                              "crossBorder":  false,
-                                                              "requires":  "",
-                                                              "notes":  [
-                                                                            "Shelf price at a Western Canada Costco, from the Costco West Fan Blog\u0027s photos. Members only. Price and stock differ by warehouse, so check yours by item number first.",
-                                                                            "Costco item 2508808, shelf tag photographed 2026-11-02."
-                                                                        ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           },
                                                           {
@@ -4315,7 +4290,7 @@ window.PRICE_DATA = {
                                                                             "Free shipping with Prime on Amazon-fulfilled items.",
                                                                             "Sold by third-party seller \u0027DiscoveryDepot\u0027 - check seller rating and warranty."
                                                                         ],
-                                                              "lastSeen":  "2027-01-02T00:40:19Z",
+                                                              "lastSeen":  "2027-01-02T06:40:19Z",
                                                               "stale":  false
                                                           }
                                                       ],
@@ -4343,7 +4318,7 @@ window.PRICE_DATA = {
                                                           {
                                                               "retailer":  "De\u0027Longhi Canada",
                                                               "message":  "no price found on https://www.delonghi.com/en-ca/p/dinamica-plus-dinamica-plus-espresso-machine/ECAM38085SB.html?pid=0132250027",
-                                                              "at":  "2027-01-02T00:40:19Z"
+                                                              "at":  "2027-01-02T06:40:19Z"
                                                           }
                                                       ]
                                        }
@@ -4378,7 +4353,7 @@ window.PRICE_DATA = {
                       "title":  "Levoit smart air purifiers on Amazon.ca",
                       "note":  "Every Levoit air purifier on Amazon.ca that can be controlled from a phone (VeSync app), one row per listing, ranked by discount. Discount = how far today\u0027s price is below Amazon\u0027s own reference price (\"List\" or \"Was\"), which can be optimistic. Your buy price is 10% below each model\u0027s lowest Amazon.ca price on record (camelcamelcamel history and this tracker, set 6 Oct 2026); an email goes out when a listing reaches it. Non-smart models, replacement filters, humidifiers, bundles and two-purifier packs are left out.",
                       "brandName":  "Levoit",
-                      "updatedAt":  "2027-01-02T00:40:19Z",
+                      "updatedAt":  "2027-01-02T06:40:19Z",
                       "error":  null,
                       "items":  [
                                     {
@@ -4392,7 +4367,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BGPF71Q6",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  180,
                                         "lowSeen":  199.99,
@@ -4409,7 +4384,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B09BJMY8HL",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  290,
                                         "lowSeen":  369.98,
@@ -4426,7 +4401,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B088GYSHDQ",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  98,
                                         "lowSeen":  113.94,
@@ -4443,7 +4418,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B08R794ZMX",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  207,
                                         "lowSeen":  254.99,
@@ -4477,8 +4452,8 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BHT3DQ8D",
-                                        "lastSeen":  "2027-01-01T00:40:20Z",
-                                        "stale":  true,
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
+                                        "stale":  false,
                                         "target":  290,
                                         "lowSeen":  373.25,
                                         "lowSeenAt":  "2026-11-27T12:40:21Z"
@@ -4494,7 +4469,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0F3HYL51Z",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  175,
                                         "lowSeen":  204,
@@ -4511,7 +4486,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B09NBXDXJW",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  98,
                                         "lowSeen":  120.89,
@@ -4528,7 +4503,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0CGVDBNJZ",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  143,
                                         "lowSeen":  193.27,
@@ -4545,7 +4520,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0CGV8FLNX",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  180,
                                         "lowSeen":  283.99,
@@ -4555,14 +4530,14 @@ window.PRICE_DATA = {
                                         "asin":  "B0GYY98MR7",
                                         "model":  "Eleva 300X",
                                         "title":  "HEPA Air Purifiers for Bedroom, Allergies Defense, Eleva 300X",
-                                        "price":  174.78,
+                                        "price":  175.81,
                                         "refPrice":  null,
                                         "refLabel":  null,
                                         "discountPct":  0,
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0GYY98MR7",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  138,
                                         "lowSeen":  140.79,
@@ -4579,7 +4554,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0H144QD45",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  126,
                                         "lowSeen":  158.39,
@@ -4596,7 +4571,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0BNDM2RNG",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  143,
                                         "lowSeen":  169.98,
@@ -4613,7 +4588,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0GXKSC38S",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  175,
                                         "lowSeen":  226.67,
@@ -4664,7 +4639,7 @@ window.PRICE_DATA = {
                                         "coupon":  null,
                                         "deal":  null,
                                         "url":  "https://www.amazon.ca/dp/B0B252LDH7",
-                                        "lastSeen":  "2027-01-02T00:40:19Z",
+                                        "lastSeen":  "2027-01-02T06:40:19Z",
                                         "stale":  false,
                                         "target":  516,
                                         "lowSeen":  528.93,
